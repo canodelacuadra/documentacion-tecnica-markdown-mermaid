@@ -1,0 +1,8 @@
+flowchart TD
+    Inicio([Inicio]) --> Leer[/Leer datos/]
+    Leer --> Validar{¿Datos válidos?}
+    Validar -- No --> Error[Mostrar error]
+    Error --> Leer
+    Validar -- Sí --> Procesar[Procesar datos]
+    Procesar --> Resultado[/Mostrar resultado/]
+    Resultado --> Fin([Fin])

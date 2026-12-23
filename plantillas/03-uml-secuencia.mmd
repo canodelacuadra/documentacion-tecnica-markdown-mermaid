@@ -1,0 +1,19 @@
+sequenceDiagram
+    autonumber
+    actor Usuario
+    participant Vista as Interfaz
+    participant Servidor
+    participant BD as Base de datos
+
+    Usuario->>Vista: acción
+    Vista->>Servidor: petición
+    Servidor->>BD: consulta
+    BD-->>Servidor: datos
+
+    alt todo correcto
+        Servidor-->>Vista: respuesta OK
+        Vista-->>Usuario: muestra resultado
+    else error
+        Servidor-->>Vista: error
+        Vista-->>Usuario: mensaje de error
+    end

@@ -1,0 +1,16 @@
+classDiagram
+    class Cliente {
+        -String nombre
+        -String email
+        +iniciarSesion() bool
+    }
+    class Pedido {
+        -Date fecha
+        +calcularTotal() double
+    }
+    class LineaPedido {
+        -int cantidad
+        +subtotal() double
+    }
+    Cliente "1" --> "0..*" Pedido : realiza
+    Pedido "1" *-- "1..*" LineaPedido : contiene

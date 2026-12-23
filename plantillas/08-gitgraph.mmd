@@ -1,0 +1,12 @@
+gitGraph
+    commit id: "inicio"
+    branch develop
+    checkout develop
+    commit id: "feature A"
+    branch feature_login
+    checkout feature_login
+    commit id: "login"
+    checkout develop
+    merge feature_login
+    checkout main
+    merge develop tag: "v1.0"

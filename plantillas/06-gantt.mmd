@@ -1,0 +1,16 @@
+gantt
+    title Plan del proyecto
+    dateFormat YYYY-MM-DD
+    axisFormat %d/%m
+    excludes weekends
+
+    section Análisis
+    Requisitos          :done, a1, 2026-01-05, 5d
+    Diseño              :a2, after a1, 5d
+
+    section Desarrollo
+    Implementación      :crit, d1, after a2, 10d
+
+    section Pruebas y entrega
+    Pruebas             :t1, after d1, 5d
+    Entrega             :milestone, m1, after t1, 0d

@@ -1,0 +1,26 @@
+erDiagram
+    CLIENTE ||--o{ PEDIDO : realiza
+    PEDIDO ||--|{ LINEA_PEDIDO : contiene
+    PRODUCTO ||--o{ LINEA_PEDIDO : aparece_en
+
+    CLIENTE {
+        int id PK
+        string nombre
+        string email UK
+    }
+    PEDIDO {
+        int id PK
+        int cliente_id FK
+        date fecha
+    }
+    LINEA_PEDIDO {
+        int id PK
+        int pedido_id FK
+        int producto_id FK
+        int cantidad
+    }
+    PRODUCTO {
+        int id PK
+        string nombre
+        decimal precio
+    }

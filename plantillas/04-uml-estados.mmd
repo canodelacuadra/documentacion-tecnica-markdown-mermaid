@@ -1,0 +1,7 @@
+stateDiagram-v2
+    state "En revisión" as EnRevision
+    [*] --> Borrador
+    Borrador --> EnRevision : enviar()
+    EnRevision --> Publicado : aprobar()
+    EnRevision --> Borrador : rechazar()
+    Publicado --> [*]
