@@ -28,21 +28,6 @@ La idea: que aprendas a tu ritmo y que puedas reutilizar cada archivo tal cual e
 
 ---
 
-## Cómo encaja con el módulo 2
-
-El módulo recorre el ciclo de vida del software. Cada fase produce documentación, y estos apuntes cubren las herramientas de documentación y diagramación que se usan en cada una:
-
-| Fase del proceso | Diagrama Mermaid | Documento |
-|---|---|---|
-| Requisitos | mindmap, flowchart | [02](02-flowchart.md), [07](07-gestion-proyecto.md) |
-| Análisis | flowchart (casos de uso), clases | [02](02-flowchart.md), [03](03-uml-clases.md) |
-| Diseño | clases, secuencia, estados, ER | [03](03-uml-clases.md)–[06](06-entidad-relacion.md) |
-| Implementación | flowchart (algoritmos) | [02](02-flowchart.md) |
-| Pruebas | secuencia, estados | [04](04-uml-secuencia.md), [05](05-uml-estados.md) |
-| Gestión del proyecto | Gantt, gitGraph | [07](07-gestion-proyecto.md) |
-
----
-
 ## Empezar en 3 pasos
 
 1. Abre esta carpeta en **VS Code** (`Archivo → Abrir carpeta`).
@@ -69,3 +54,9 @@ No hace falta instalar Mermaid: los diagramas se dibujan en la vista previa de M
 - Si tu versión no lo renderiza: extensión **Markdown Preview Mermaid Support** (Matt Bierner).
 - Opcional: extensión **Mermaid Chart** para editar archivos `.mmd` y exportar SVG/PNG.
 - Mermaid también se renderiza de forma nativa en GitHub, GitLab y Notion.
+
+---
+
+## Licencia
+
+Este material se distribuye bajo la licencia **Creative Commons Atribución 4.0 Internacional (CC BY 4.0)**: puedes usarlo, compartirlo y adaptarlo citando la autoría. Consulta el archivo [LICENSE](LICENSE) para los detalles.
