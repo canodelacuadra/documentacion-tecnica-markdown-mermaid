@@ -65,6 +65,8 @@ La documentación se genera en **todas** las fases y se actualiza con el proyect
 
 Los diagramas que verás en el resto de esta colección **son documentación**: Mermaid es una forma de escribirla mantenible.
 
+> **Ejemplo completo:** puedes ver este ciclo aplicado a una app real, con sus diagramas y enlaces al código, en la carpeta [`uf1844-app/docs/`](https://github.com/canodelacuadra/uf1844-app/tree/main/uf1844-app/docs) del repositorio [Casa Rural El Olivo](https://github.com/canodelacuadra/uf1844-app).
+
 ---
 
 ## 4. Tipos de documentación

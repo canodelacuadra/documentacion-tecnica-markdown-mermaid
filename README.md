@@ -48,6 +48,23 @@ No hace falta instalar Mermaid: los diagramas se dibujan en la vista previa de M
 
 ---
 
+## Ejemplo completo en el ciclo de vida
+
+En el repositorio de la app [Casa Rural El Olivo (UF1844)](https://github.com/canodelacuadra/uf1844-app) tienes un ejemplo real de estos apuntes aplicados a un proyecto: la carpeta [`uf1844-app/docs/`](https://github.com/canodelacuadra/uf1844-app/tree/main/uf1844-app/docs) documenta la app con Markdown y Mermaid fase por fase.
+
+| Fase | Documento |
+|---|---|
+| Índice y mapa del ciclo de vida | [docs/README.md](https://github.com/canodelacuadra/uf1844-app/blob/main/uf1844-app/docs/README.md) |
+| Planificación | [01-planificacion.md](https://github.com/canodelacuadra/uf1844-app/blob/main/uf1844-app/docs/01-planificacion.md) |
+| Requisitos | [02-requisitos.md](https://github.com/canodelacuadra/uf1844-app/blob/main/uf1844-app/docs/02-requisitos.md) |
+| Análisis | [03-analisis.md](https://github.com/canodelacuadra/uf1844-app/blob/main/uf1844-app/docs/03-analisis.md) |
+| Diseño | [04-diseno.md](https://github.com/canodelacuadra/uf1844-app/blob/main/uf1844-app/docs/04-diseno.md) |
+| Implementación | [05-implementacion.md](https://github.com/canodelacuadra/uf1844-app/blob/main/uf1844-app/docs/05-implementacion.md) |
+| Pruebas | [06-pruebas.md](https://github.com/canodelacuadra/uf1844-app/blob/main/uf1844-app/docs/06-pruebas.md) |
+| Despliegue y mantenimiento | [07-despliegue-mantenimiento.md](https://github.com/canodelacuadra/uf1844-app/blob/main/uf1844-app/docs/07-despliegue-mantenimiento.md) |
+
+---
+
 ## Requisitos
 
 - **VS Code** (versión reciente; ya renderiza Mermaid en el preview de Markdown).
